@@ -9,7 +9,6 @@ One-line game pitch for make.fun's "Pitch a Game in One Line" bounty. The progra
 ## Entry
 
 > PAPER TRAIL: a tax auditor in a haunted kingdom — every receipt you stamp rewrites history, and the ghosts audit you back.
-
 Length: 122 characters (gate limit: 140).
 
 ## Run it
